@@ -12,8 +12,6 @@ python parody of llparse (believe it or not). I took to time to manually enter t
 llhttp as a template. This library works excatly like llhttp but with a few less apis involved
 as it's not entirely a protocol but rather a list of known rules when splitting up arguments out of a string.
 
-## API
-The following callbacks can return 0 (proceed normally), -1 (error) or SLE_PAUSED (pause the parser):
-- ``
+
 
 
