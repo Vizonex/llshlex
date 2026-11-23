@@ -1,0 +1,7 @@
+# C artifacts
+build
+# nodejs modules
+node_modules
+# Nodeenv
+.venv
+

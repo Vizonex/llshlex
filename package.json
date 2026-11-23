@@ -1,0 +1,26 @@
+{
+  "name": "llshlex",
+  "version": "1.0.0",
+  "description": "Fast shell parser written in llparse",
+  "keywords": [
+    "llparse"
+  ],
+  "license": "MIT",
+  "author": "Vizonex",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test",
+    "build": "node --import tsx bin/generate.ts",
+    "build-ts": "tsc"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.6",
+    "llparse": "^7.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "tsc": "^2.0.4"
+  }
+}
