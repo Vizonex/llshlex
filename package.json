@@ -10,17 +10,23 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "test",
+    "test": "node --import tsx ./tests/llshlex.test.ts",
     "build": "node --import tsx bin/generate.ts",
     "build-ts": "tsc"
   },
-  "dependencies": {
-    "@types/node": "^26.6.6",
-    "llparse": "^7.3.1",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
-  },
   "devDependencies": {
-    "tsc": "^2.0.4"
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^5.8.0",
+    "@types/node": "^26.6.4",
+    "eslint": "^10.0.3",
+    "llparse-dot": "^1.0.1",
+    "llparse-test-fixture": "^5.1.0",
+    "mdgator": "^1.1.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.55.0"
+  },
+  "dependencies": {
+    "llparse": "^7.3.1"
   }
 }

@@ -20,6 +20,9 @@ export declare type MatchValue = MatchSingleValue | ReadonlyArray<MatchSingleVal
 export declare type CallbackType = 'on_param_begin' | 'on_param_complete';
 
 
+export interface IShlexResult {
+  readonly entry: Node;
+}
 
 
 const WHITESPACE_CHARS = [' ','\t','\r', '\n'] as const;
@@ -98,7 +101,7 @@ export class LLShlex {
         return this.start_param(node);
     }
 
-    public build() : Node {
+    public build() : IShlexResult {
         const p = this.llparse;
         p.property('ptr', 'settings');
         const whitespace = p.node('whitespace');
@@ -109,6 +112,6 @@ export class LLShlex {
             .match('\'', this.token('single_quote', true, '\'', whitespace))
             .otherwise(this.token('word', true, WHITESPACE_CHARS, whitespace));
         
-        return whitespace;
+        return {"entry": whitespace};
     }
 }

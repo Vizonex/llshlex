@@ -22,7 +22,7 @@ const llparse = new LLParse('llshlex__internal');
 
 const cHeaders = new CHeaders();
 const nativeHeaders = readFileSync(resolve(__dirname, '../src/native/api.h'));
-const generated = llparse.build(new LLShlex(llparse).build(), {
+const generated = llparse.build(new LLShlex(llparse).build().entry, {
   c: {
     header: 'llshlex',
   },
